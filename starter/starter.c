@@ -8,8 +8,12 @@
 #include <string.h>
 
 /* As it is given out: the game goes into the folder "game" next to the
- * program. (LOCAL is the author's own installation.) */
-#if defined(LOCAL)
+ * program. (LOCAL and POLISH are the author's own installations: the game as
+ * it is, and a Polish translation of it.) */
+#if defined(POLISH)
+#define GAME L"..\\Gobliins2-spolszczenie\\proba"
+#define SAVES L"zapisy-pl"
+#elif defined(LOCAL)
 #define GAME L"..\\goblins2"
 #define SAVES L"zapisy"
 #else
@@ -83,7 +87,11 @@ int WINAPI wWinMain(HINSTANCE inst, HINSTANCE prev, LPWSTR args, int show) {
 	swprintf(path, MAX_PATH, L"%ls" SAVES, dir);
 	CreateDirectoryW(path, NULL);
 	SetEnvironmentVariableW(L"SCUMMVM_TWO_MICE", L"1");
-	swprintf(cmd, 4096, L"\"%ls\" -c \"%ls" SAVES L"\\scummvm.ini\" --savepath=\"%ls" SAVES L"\" -l \"%ls" SAVES L"\\scummvm.log\" -d0 -F --aspect-ratio -p \"%ls\" --auto-detect",
+#if defined(LOCAL) || defined(POLISH)
+	/* (For looking around: ] and [ go to the next and the previous level.) */
+	SetEnvironmentVariableW(L"SCUMMVM_TWO_MICE_JUMP", L"1");
+#endif
+	swprintf(cmd, 4096, L"\"%ls\" -c \"%ls" SAVES L"\\scummvm.ini\" --savepath=\"%ls" SAVES L"\" -l \"%ls" SAVES L"\\scummvm.log\" -d0 --no-fullscreen --aspect-ratio -p \"%ls\" --auto-detect",
 		exe, dir, dir, dir, game);
 	memset(&si, 0, sizeof(si));
 	si.cb = sizeof(si);
