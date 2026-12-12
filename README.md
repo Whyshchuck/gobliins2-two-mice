@@ -20,6 +20,7 @@ The game is not included. Windows only for now.
 - The goblins leave a screen together, as they always did: when one of them takes an exit, the other comes along.
 - Where the game leaves only one goblin to play, both mice lead him.
 - The game's own menus, the inventory and the dialogs take a click from either mouse. `Escape` skips the intro.
+- The game starts in a window; `Alt+Enter` gives it the whole screen and back. `Alt+Tab` or the Windows key hands the mouse back to the system.
 - With one mouse only it is the plain game, played the usual way.
 
 ## Known rough edges

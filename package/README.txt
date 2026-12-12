@@ -29,6 +29,9 @@ Good to know
 - The game's own menus, the inventory and the dialogs take a click from
   either mouse.
 - Escape skips the intro.
+- The game starts in a window. Alt+Enter gives it the whole screen,
+  Alt+Enter again brings the window back.
+- Alt+Tab or the Windows key hands the mouse back to the system.
 - With one mouse only it is the plain game, played the usual way.
 - The game is not included. The English floppy edition was tried; any
   edition that ScummVM plays should do.
