@@ -2,7 +2,7 @@
 
 Two players at one computer, each with a mouse and a goblin of their own, both on the same screen at the same time.
 
-![Fingus and Winkle walking at once, a pointer each](screenshot.png)
+![Two players at once: Fingus with the yellow pointer, Winkle with the blue one](demo.gif)
 
 ## How to play
 
